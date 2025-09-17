@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Arcade Chiqui</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+    body {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      font-family: 'Press Start 2P', cursive;
+      text-align: center;
+      padding: 50px;
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    h1 {
+      color: #ffcc00;
+      text-shadow: 0 0 10px #ffcc00, 0 0 20px #ff66cc, 0 0 30px #00ffff;
+      font-size: 28px;
+      margin-bottom: 50px;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ffcc00, 0 0 20px #ff66cc; }
+      to { text-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff; }
+    }
+
+    .folder-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .folder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      background: linear-gradient(145deg, #ff66cc, #ffcc00);
+      border-radius: 15px;
+      text-decoration: none;
+      color: #111;
+      font-size: 12px;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.6), 0 0 15px #ff66cc;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .folder span {
+      font-size: 18px;
+    }
+
+    .folder::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: rgba(255,255,255,0.1);
+      transform: rotate(25deg);
+      transition: 0.5s;
+    }
+
+    .folder:hover::before {
+      left: 100%;
+      top: 100%;
+    }
+
+    .folder:hover {
+      background: linear-gradient(145deg, #00ffff, #ff66cc);
+      color: #fff;
+      transform: scale(1.1) rotate(-2deg);
+      box-shadow: 0 0 25px #00ffff, 0 0 40px #ff66cc;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎮 Arcade Chiqui 🎮</h1>
+  <div class="folder-list">
+    <a href="Candy_Crush/index.html" class="folder"><span>🍬</span> Candy Crush</a>
+    <a href="carrera_del_caos/index.html" class="folder"><span>🏎️</span> Carrera de caos</a>
+    <a href="dinosaurio_de_google-/index.html" class="folder"><span>🦖</span> Dinosaurios</a>
+    <a href="flappy-bird-/index.html" class="folder"><span>🐦</span> Pájaro saltarín</a>
+    <a href="juego/index.html" class="folder"><span>🔥</span> Imposible</a>
+    <a href="juego_2d/index.html" class="folder"><span>🗡️</span> Aventura</a>
+    <a href="Juego_2D/index.html" class="folder"><span>🚀</span> Nave 2.0</a>
+    <a href="juegp2.0/index.html" class="folder"><span>🥷</span> Ninja</a>
+    <a href="Nave/index.html" class="folder"><span>🛸</span> Nave</a>
+    <a href="Orbita/src/index.html" class="folder"><span>🌍</span> Órbita</a>
+    <a href="pacmann/index.html" class="folder"><span>👻</span> Pac-Man</a>
+    <a href="pong_juego/index.html" class="folder"><span>🏓</span> Pong</a>
+    <a href="snake/index.html" class="folder"><span>🐍</span> Snake</a>
+    <a href="Tetris/index.html" class="folder"><span>🧩</span> Tetris</a>
+    <a href="tiro_blanco/index.html" class="folder"><span>🎯</span> Tiro al blanco</a>
+    <a href="Tower-blocks/index.html" class="folder"><span>🏗️</span> Torre de bloques</a>
+  </div>
+</body>
+</html>
